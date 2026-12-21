@@ -2,6 +2,10 @@
 
 A Fabric mod for Minecraft 26.3 that makes mobs walk along 8 fixed directions (north, northeast, east, and so on, in 45° steps) instead of in any direction. While a mob walks, its torso stays locked to that direction and its head stays free to look around.
 
+## Download
+
+Get the latest jar from the [Releases page](https://github.com/bloodednuman-wq/directional-movement/releases/latest) and put it in your `mods` folder. See [Requirements](#requirements) below.
+
 ## What it does
 
 - **8-axis walking.** When a mob walks toward a point, its heading is rounded to the nearest 45°, so it moves in straight lines and diagonals. Jumping, falling and stepping up blocks work as in vanilla.
