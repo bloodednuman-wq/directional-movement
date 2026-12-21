@@ -2,14 +2,18 @@
 	"schemaVersion": 1,
 	"id": "directional-movement",
 	"version": "${version}",
-	"name": "Directional-movement",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "Directional Movement",
+	"description": "Mobs walk along 8 axes (45° steps), with their torso locked to the direction they walk. Developed with AI assistance (Claude by Anthropic); see the README.",
 	"authors": [
-		"Me!"
+		"bloodednuman-wq"
+	],
+	"contributors": [
+		"Claude (Anthropic AI, via Claude Code)"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://github.com/bloodednuman-wq/directional-movement",
+		"sources": "https://github.com/bloodednuman-wq/directional-movement",
+		"issues": "https://github.com/bloodednuman-wq/directional-movement/issues"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/directional-movement/icon.png",
